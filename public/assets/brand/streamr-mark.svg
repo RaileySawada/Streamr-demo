@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+  <title id="title">Streamr icon</title>
+  <defs>
+    <linearGradient id="lime" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#efff4f"/>
+      <stop offset="1" stop-color="#a8e900"/>
+    </linearGradient>
+    <linearGradient id="ink" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#202936"/>
+      <stop offset="1" stop-color="#080b10"/>
+    </linearGradient>
+  </defs>
+  <circle cx="12" cy="64" r="5.5" fill="url(#lime)"/>
+  <path d="M31 36C18 50 18 78 31 92" fill="none" stroke="url(#lime)" stroke-width="9" stroke-linecap="round"/>
+  <path d="M47 44C37 55 37 73 47 84" fill="none" stroke="url(#lime)" stroke-width="9" stroke-linecap="round"/>
+  <path d="M53 20 113 56c8 5 8 11 0 16l-60 36c-8 5-14 1-10-8l16-27c4-7 4-11 0-18L43 28c-4-9 2-13 10-8Z" fill="url(#ink)"/>
+  <path d="m68 49 24 15-24 15c-5 3-8 1-8-5V54c0-6 3-8 8-5Z" fill="url(#lime)"/>
+</svg>

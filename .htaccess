@@ -1,0 +1,10 @@
+Options -Indexes
+RewriteEngine On
+
+# Never expose backend code, credentials, dependency files, or caches.
+RewriteRule ^(?:streamr-app|vendor|cache|lib)(?:/|$) - [F,L,NC]
+RewriteRule ^(?:\.env|composer\.(?:json|lock)|config(?:\.example)?\.php|README\.md)$ - [F,L,NC]
+
+# Public is the only web-facing directory.
+RewriteRule ^$ public/ [L]
+RewriteRule ^(?!public(?:/|$))(.*)$ public/$1 [L]

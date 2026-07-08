@@ -1,0 +1,6 @@
+/streamr-app/cache/*.json
+/streamr-app/.env.*
+/streamr-app/.env
+!/streamr-app/.env.example
+/streamr-app/vendor/
+!/streamr-app/cache/.gitkeep

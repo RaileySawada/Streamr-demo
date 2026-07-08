@@ -1,0 +1,9 @@
+{
+  "name": "railey/streamr-demo",
+  "description": "PHP backend for the Streamr demo catalog.",
+  "license": "proprietary",
+  "require": {
+    "guzzlehttp/guzzle": "^7.12",
+    "composer/ca-bundle": "^1.5"
+  }
+}

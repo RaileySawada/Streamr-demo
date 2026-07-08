@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#07090d" />
+    <meta
+      name="description"
+      content="Explore movies, series, and anime in a polished TMDB-powered catalog demo."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Streamr" />
+    <meta property="og:title" content="Streamr Demo" />
+    <meta
+      property="og:description"
+      content="Explore movies, series, and anime in a polished TMDB-powered catalog demo."
+    />
+    <meta property="og:image" content="assets/images/og-image.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Streamr catalog preview artwork" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Streamr Demo" />
+    <meta
+      name="twitter:description"
+      content="Explore movies, series, and anime in a polished TMDB-powered catalog demo."
+    />
+    <meta name="twitter:image" content="assets/images/og-image.png" />
+    <base href="./" />
+    <title>Streamr (Movies &amp; Series)</title>
+    <link rel="icon" href="favicon.ico" sizes="any" />
+    <link
+      rel="icon"
+      href="assets/brand/streamr-mark.svg"
+      type="image/svg+xml"
+    />
+    <link rel="apple-touch-icon" href="assets/brand/streamr-mark.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+    />
+    <link rel="stylesheet" href="assets/css/app.css?v=20260621-4" />
+  </head>
+  <body>
+    <header class="site-header" id="siteHeader">
+      <a class="brand" href="./" data-link aria-label="Streamr home">
+        <img
+          src="assets/brand/streamr-mark.svg"
+          alt=""
+          width="38"
+          height="38"
+        />
+        <strong>streamr</strong>
+      </a>
+      <nav aria-label="Primary navigation">
+        <a href="./" data-link data-nav="home">Home</a>
+        <a href="movies" data-link data-nav="movies">Movies</a>
+        <a href="series" data-link data-nav="series">Series</a>
+        <a href="anime" data-link data-nav="anime">Anime</a>
+        <a href="library" data-link data-nav="library">My Library</a>
+        <a href="about" data-link data-nav="about">About</a>
+      </nav>
+      <div class="header-actions">
+        <button
+          class="header-action header-search"
+          type="button"
+          data-route="search"
+          aria-label="Open search"
+        >
+          <i class="fa-solid fa-magnifying-glass"></i>
+        </button>
+        <a
+          class="header-action header-about"
+          href="about"
+          data-link
+          data-nav="about"
+          aria-label="Open about page"
+        >
+          <i class="fa-solid fa-circle-info"></i>
+        </a>
+      </div>
+    </header>
+
+    <main id="app" aria-live="polite">
+      <section class="route-loading">
+        <span></span>
+        <p>Loading Streamr…</p>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-cta">
+        <div>
+          <span class="eyebrow">Still deciding?</span>
+          <h2>Your next story is one search away.</h2>
+        </div>
+        <a class="footer-search" href="search" data-link>
+          <i class="fa-solid fa-magnifying-glass"></i>
+          Explore the catalog
+        </a>
+      </div>
+      <div class="footer-main">
+        <a class="footer-brand" href="./" data-link aria-label="Streamr home">
+          <img src="assets/brand/streamr-mark.svg" alt="" width="44" height="44" />
+          <div>
+            <strong>streamr</strong>
+            <p>Movies, series, and anime—ready when you are.</p>
+          </div>
+        </a>
+        <nav class="footer-links" aria-label="Footer navigation">
+          <a href="./" data-link>Home</a>
+          <a href="movies" data-link>Movies</a>
+          <a href="series" data-link>Series</a>
+          <a href="anime" data-link>Anime</a>
+          <a href="search" data-link>Search</a>
+          <a href="library" data-link>My Library</a>
+          <a href="about" data-link>About &amp; Credits</a>
+        </nav>
+      </div>
+      <div class="footer-bottom">
+        <span>© <span data-current-year></span> Streamr</span>
+        <span>Watch beautifully, on every screen.</span>
+      </div>
+    </footer>
+
+    <nav class="mobile-dock" aria-label="Mobile navigation">
+      <a href="./" data-link data-nav="home">
+        <i class="fa-solid fa-house"></i><span>Home</span>
+      </a>
+      <a href="movies" data-link data-nav="movies">
+        <i class="fa-solid fa-film"></i><span>Movies</span>
+      </a>
+      <a href="series" data-link data-nav="series">
+        <i class="fa-solid fa-clapperboard"></i><span>Series</span>
+      </a>
+      <a href="anime" data-link data-nav="anime">
+        <i class="fa-solid fa-dragon"></i><span>Anime</span>
+      </a>
+      <a href="library" data-link data-nav="library">
+        <i class="fa-solid fa-bookmark"></i><span>Library</span>
+      </a>
+    </nav>
+
+    <div class="toast" id="toast" role="status"></div>
+    <script src="assets/js/app.js?v=20260621-4"></script>
+  </body>
+</html>
